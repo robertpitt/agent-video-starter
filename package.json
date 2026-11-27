@@ -1,0 +1,13 @@
+{
+  "name": "agent-video-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An agent-first video production workflow with durable, human-reviewed stages.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "video": "node src/cli.mjs",
+    "test": "node --test"
+  }
+}

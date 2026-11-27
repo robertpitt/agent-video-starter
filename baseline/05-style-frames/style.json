@@ -1,0 +1,33 @@
+{
+  "direction": "Botanical print with warm cream, bark, and leaf green. One saturated accent and large serif headlines make the tiny scene feel considered.",
+  "font": "serif",
+  "palette": {
+    "surface": "#fbf0d9",
+    "ink": "#273422",
+    "muted": "#e7d6b9",
+    "accent": "#63783c",
+    "accentInk": "#f9c77d"
+  },
+  "frames": [
+    {
+      "scene": "S01",
+      "frame": 34,
+      "note": "A clear silhouette and one visual focal point."
+    },
+    {
+      "scene": "S02",
+      "frame": 54,
+      "note": "The original shape vocabulary continues into the reveal."
+    },
+    {
+      "scene": "S03",
+      "frame": 42,
+      "note": "Warm light distinguishes the window from the planter."
+    },
+    {
+      "scene": "S04",
+      "frame": 90,
+      "note": "Hold the name and line through the last frame."
+    }
+  ]
+}

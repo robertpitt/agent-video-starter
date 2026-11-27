@@ -1,0 +1,70 @@
+{
+  "S01": {
+    "moves": [
+      {
+        "layer": "seed",
+        "start": 3,
+        "end": 24,
+        "ease": "ease-in-out"
+      }
+    ],
+    "cues": [
+      24
+    ]
+  },
+  "S02": {
+    "moves": [
+      {
+        "layer": "stem",
+        "start": 0,
+        "end": 25,
+        "ease": "ease-out"
+      },
+      {
+        "layer": "leaf-left",
+        "start": 11,
+        "end": 34,
+        "ease": "ease-out"
+      },
+      {
+        "layer": "leaf-right",
+        "start": 17,
+        "end": 43,
+        "ease": "ease-out"
+      }
+    ],
+    "cues": [
+      43
+    ]
+  },
+  "S03": {
+    "moves": [
+      {
+        "layer": "window",
+        "start": 0,
+        "end": 21,
+        "ease": "ease-out"
+      }
+    ],
+    "cues": [
+      21
+    ]
+  },
+  "S04": {
+    "moves": [
+      {
+        "layer": "name",
+        "start": 0,
+        "end": 18,
+        "ease": "ease-out"
+      },
+      {
+        "layer": "tagline",
+        "start": 10,
+        "end": 27,
+        "ease": "ease-out"
+      }
+    ],
+    "cues": []
+  }
+}
